@@ -26,25 +26,26 @@ print (type(df))
 
 # basic understanding of dataframe
 
-df.head(2) # Display the first 2 rows of the DataFrame
+# Display the first 2 rows of the DataFrame
 print (df.head(2))
 
-df.tail(2) # Display the last 2 rows of the DataFrame
+# Display the last 2 rows of the DataFrame
 print(df.tail(2))
 
-df.shape # Display the shape of the DataFrame (rows, columns)
+# Display the shape of the DataFrame (rows, columns)
 print (df.shape)
 
-df.columns # Display the column names of the DataFrame
+# Display the column names of the DataFrame
 print(df.columns)
 
-df.rename(columns={'Name': 'Student Name', 'Age': 'Student Age'} , inplace=True) # Rename columns in the DataFrame
-print(df.rename(columns={'Name': 'Student Name', 'Age': 'Student Age'} , inplace=True)) 
+# Rename columns in the DataFrame
+D = df.rename(columns={'Name': 'Student Name', 'Age': 'Student Age'} , inplace=True) 
+print(D) 
 
-df.info() # Display information about the DataFrame, including data types and non-null counts
+# Display information about the DataFrame, including data types and non-null counts
 print(df.info())
 
-df.describe() # Display summary statistics of the DataFrame
+# Display summary statistics of the DataFrame
 print(df.describe())
 
 df.to_csv('test.csv') # Save the DataFrame to a CSV file named 'test.csv'
