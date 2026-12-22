@@ -46,3 +46,11 @@ print(df.info())
 
 df.describe() # Display summary statistics of the DataFrame
 print(df.describe())
+
+df.to_csv('test.csv') # Save the DataFrame to a CSV file named 'test.csv'
+print(df.to_csv('test.csv', index=False)) # Save the DataFrame to a CSV file without the index column)
+
+
+
+
+
